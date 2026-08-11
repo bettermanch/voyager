@@ -1,0 +1,70 @@
+{
+  "stars": [
+    {
+      "id": 1,
+      "name": "Andy",
+      "gender": "male",
+      "age": 36
+    },
+    {
+      "id": 2,
+      "name": "Aaron",
+      "gender": "male",
+      "age": 34
+    },
+    {
+      "id": 3,
+      "name": "Summer",
+      "gender": "female",
+      "age": 28
+    },
+    {
+      "id": 4,
+      "name": "Seven",
+      "gender": "female",
+      "age": 26
+    },
+    {
+      "id": 5,
+      "name": "Jacky",
+      "gender": "male",
+      "age": 32
+    },
+    {
+      "id": 6,
+      "name": "Leon",
+      "gender": "male",
+      "age": 30
+    },
+    {
+      "id": 7,
+      "name": "Crystal",
+      "gender": "female",
+      "age": 30
+    },
+    {
+      "id": 8,
+      "name": "Jeoy",
+      "gender": "female",
+      "age": 32
+    },
+    {
+      "id": 9,
+      "name": "Nicholas",
+      "gender": "male",
+      "age": 34
+    },
+    {
+      "id": 10,
+      "name": "Cecilia",
+      "gender": "female",
+      "age": 24
+    },
+    {
+      "id": 11,
+      "name": "Jimmy",
+      "gender": "male",
+      "age": 27
+    }
+  ]
+}
